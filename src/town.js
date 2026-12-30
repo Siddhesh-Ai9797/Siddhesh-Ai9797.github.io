@@ -124,7 +124,7 @@ export function buildTown() {
     });
   });
 
-  // ---------- 2 NutriScan AI: a market where food rides through a scanner ----------
+  // ---------- 2 Platewink: a market where food rides through a scanner ----------
   const foods = [
     p => { p.geo(new THREE.LatheGeometry([[0, 0.12], [0.3, 0], [0.55, 0.12], [0.72, 0.5], [0.68, 0.9], [0.4, 1.1], [0.12, 1.02], [0, 0.92]].map(v => new THREE.Vector2(...v)), 28), 0, 0, 0, '#e0342b'); p.cyl(0, 0.92, 0, 0.04, 0.05, 0.45, '#6b3f22', 'solid', 6, 0, -0.2); p.ball(0.25, 1.28, 0, 0.24, '#7cc142', 'solid', 0.06, 0.12); },
     p => { p.cyl(0, 0, 0, 0.72, 0.62, 0.26, '#d9964a'); p.cyl(0, 0.26, 0, 0.76, 0.76, 0.1, '#6fb04a'); p.cyl(0, 0.36, 0, 0.72, 0.72, 0.2, '#6b3a22'); p.box(0, 0.55, 0, 1.12, 0.06, 1.12, '#ffc53d', 'solid', 0.5); p.ball(0, 0.6, 0, 0.73, '#e0a050', 'solid', 0.48, 0.73); for (let i = 0; i < 9; i++) p.ball(Math.cos(i * 2.4) * 0.1 * Math.sqrt(i) * 1.5, 1.04 - i * 0.012, Math.sin(i * 2.4) * 0.1 * Math.sqrt(i) * 1.5, 0.045, '#fff2d0'); },
@@ -137,7 +137,7 @@ export function buildTown() {
     for (let i = 0; i < 12; i++) b.box(-3.85 + i * 0.7, 2.25, 0.95, 0.7, 0.08, 1.5, i % 2 ? '#ffffff' : '#2fa36b', 'solid', 0, 0.42);
     for (let i = 0; i < 4; i++) b.box(-3 + i * 2, 0.5, 0.42, 1.5, 1.35, 0.06, '#ffd68a', 'glow');
     for (let i = 0; i < 5; i++) { b.box(-3.2 + i * 1.6, 0.12, 0.95, 1.3, 0.42, 0.6, '#a3764a'); for (let k = 0; k < 8; k++) b.ball(-3.65 + i * 1.6 + (k % 4) * 0.3, 0.6, 0.82 + Math.floor(k / 4) * 0.27, 0.16, ['#e0342b', '#ff9526', '#7cc142', '#ffd23f', '#8e4bb0'][i]); }
-    b.sign('NUTRISCAN MARKET', 0, 3.4, 0.45, 5.6, 0.74, '#ffffff', '#1f7a50'); b.box(0, 3, 0.36, 5.8, 0.86, 0.1, '#e9f5ec');
+    b.sign('PLATEWINK MARKET', 0, 3.4, 0.45, 5.6, 0.74, '#ffffff', '#1f7a50'); b.box(0, 3, 0.36, 5.8, 0.86, 0.1, '#e9f5ec');
     b.box(0, 0.12, 2.9, 9, 0.75, 1.5, '#4b545e'); b.box(0, 0.87, 2.9, 9, 0.08, 1.3, '#23282e'); for (let i = 0; i < 15; i++) b.cyl(-4.3 + i * 0.614, 0.5, 3.6, 0.13, 0.13, 0.08, '#c4ccd4', 'metal', 12, Math.PI / 2);
     for (const x of [-1, 1]) b.box(x * 0.32, 0.12, 2.9 + x * 0, 0.02, 0.01, 0.01, '#fff');
     for (const z of [2.0, 3.8]) b.box(0, 0.12, z, 0.9, 2.9, 0.22, '#f4f6f8'); b.box(0, 3.02, 2.9, 0.9, 0.3, 2.02, '#f4f6f8');
